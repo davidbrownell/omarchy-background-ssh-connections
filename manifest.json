@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "davidbrownell.omarchy-background-ssh-connections",
+  "name": "Background SSH Connections",
+  "version": "1.0.0",
+  "author": "david_brownell",
+  "license": "MIT",
+  "description": "Pick SSH hosts from a popup and keep background connections to them",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Background SSH Connections",
+    "description": "Click to pick hosts to connect or disconnect in the background; right click to recheck",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "hosts": "",
+      "refreshIntervalSec": 15
+    },
+    "schema": [
+      {
+        "key": "hosts",
+        "type": "string",
+        "label": "Hosts to list (comma separated; blank lists every Host alias in ~/.ssh/config)",
+        "defaultValue": ""
+      },
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Check interval while connected (seconds)",
+        "min": 5,
+        "max": 3600,
+        "step": 1,
+        "defaultValue": 15
+      }
+    ]
+  }
+}

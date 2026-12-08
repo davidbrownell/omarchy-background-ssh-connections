@@ -1,0 +1,12 @@
+{
+  "tooltip.none": "SSH: no background connections",
+  "tooltip.connected": { "one": "SSH: connected to %1", "other": "SSH: connected to %1" },
+  "popup.title": "Background SSH sessions",
+  "popup.empty": "No hosts in ~/.ssh/config have ControlMaster and ControlPath set",
+  "row.connecting": "%1 — connecting…",
+  "row.disconnecting": "%1 — disconnecting…",
+  "row.failed": "%1 — failed",
+  "notify.title": "SSH connection",
+  "notify.failed": "Could not connect to %1: %2",
+  "notify.dropped": "Connection to %1 dropped"
+}
